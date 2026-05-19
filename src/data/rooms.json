@@ -1,0 +1,122 @@
+{
+  "rooms": [
+    {
+      "id": "cozy-room",
+      "name": "Phòng Ấm Cúng",
+      "description": "Phòng nhỏ ấm áp với màu pastel dịu nhẹ",
+      "emoji": "🏠",
+      "unlockCost": 0,
+      "isUnlocked": true,
+      "defaultLayout": {
+        "wallStyle": "pastel-pink",
+        "floorStyle": "wood",
+        "furniture": [
+          {
+            "id": "default-bed",
+            "name": "Giường nhỏ",
+            "emoji": "🛏️",
+            "category": "bed",
+            "position": { "x": 10, "y": 20 },
+            "zIndex": 1,
+            "isDefault": true
+          },
+          {
+            "id": "default-bowl",
+            "name": "Bát ăn",
+            "emoji": "🥣",
+            "category": "food-station",
+            "position": { "x": 70, "y": 60 },
+            "zIndex": 1,
+            "isDefault": true
+          },
+          {
+            "id": "default-water",
+            "name": "Bát nước",
+            "emoji": "💧",
+            "category": "food-station",
+            "position": { "x": 80, "y": 60 },
+            "zIndex": 1,
+            "isDefault": true
+          },
+          {
+            "id": "default-toilet",
+            "name": "Khay vệ sinh",
+            "emoji": "🚽",
+            "category": "toilet",
+            "position": { "x": 85, "y": 30 },
+            "zIndex": 1,
+            "isDefault": true
+          },
+          {
+            "id": "default-toy-ball",
+            "name": "Bóng chơi",
+            "emoji": "⚽",
+            "category": "toy",
+            "position": { "x": 50, "y": 70 },
+            "zIndex": 1,
+            "isDefault": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "garden-room",
+      "name": "Phòng Vườn",
+      "description": "Không gian xanh mát với sàn cỏ và ánh nắng",
+      "emoji": "🌿",
+      "unlockCost": 200,
+      "isUnlocked": false,
+      "defaultLayout": {
+        "wallStyle": "pastel-green",
+        "floorStyle": "grass",
+        "furniture": [
+          {
+            "id": "garden-bed",
+            "name": "Đệm ngoài trời",
+            "emoji": "🛋️",
+            "category": "bed",
+            "position": { "x": 10, "y": 20 },
+            "zIndex": 1,
+            "isDefault": true
+          },
+          {
+            "id": "garden-bowl",
+            "name": "Bát ăn ngoài trời",
+            "emoji": "🥣",
+            "category": "food-station",
+            "position": { "x": 70, "y": 60 },
+            "zIndex": 1,
+            "isDefault": true
+          },
+          {
+            "id": "garden-water",
+            "name": "Bát nước",
+            "emoji": "💧",
+            "category": "food-station",
+            "position": { "x": 80, "y": 60 },
+            "zIndex": 1,
+            "isDefault": true
+          },
+          {
+            "id": "garden-toilet",
+            "name": "Góc vệ sinh",
+            "emoji": "🌱",
+            "category": "toilet",
+            "position": { "x": 85, "y": 30 },
+            "zIndex": 1,
+            "isDefault": true
+          },
+          {
+            "id": "garden-toy",
+            "name": "Đồ chơi ngoài trời",
+            "emoji": "🪀",
+            "category": "toy",
+            "position": { "x": 50, "y": 70 },
+            "zIndex": 1,
+            "isDefault": true
+          }
+        ]
+      }
+    }
+  ]
+}

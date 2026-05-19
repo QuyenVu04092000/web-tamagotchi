@@ -1,0 +1,188 @@
+{
+  "categories": [
+    {
+      "id": "dog",
+      "label": "Chó",
+      "emoji": "🐶",
+      "description": "Người bạn trung thành và năng động"
+    },
+    {
+      "id": "cat",
+      "label": "Mèo",
+      "emoji": "🐱",
+      "description": "Độc lập, tinh tế và đáng yêu"
+    },
+    {
+      "id": "hamster",
+      "label": "Chuột hamster",
+      "emoji": "🐹",
+      "description": "Nhỏ bé, dễ thương và hiếu kỳ"
+    },
+    {
+      "id": "other",
+      "label": "Khác",
+      "emoji": "🐾",
+      "description": "Những người bạn đặc biệt khác"
+    }
+  ],
+  "variants": [
+    {
+      "id": "shiba",
+      "categoryId": "dog",
+      "name": "Shiba Inu",
+      "description": "Chó Shiba dễ thương với bộ lông vàng đặc trưng",
+      "emoji": "🦊",
+      "availableSizes": ["small", "medium"],
+      "availablePersonalities": ["playful", "curious", "energetic"],
+      "baseStats": {
+        "hungerDecayRate": 3,
+        "thirstDecayRate": 4,
+        "energyDecayRate": 2,
+        "happinessDecayRate": 2
+      }
+    },
+    {
+      "id": "poodle",
+      "categoryId": "dog",
+      "name": "Poodle",
+      "description": "Chó Poodle thông minh và thanh lịch",
+      "emoji": "🐩",
+      "availableSizes": ["small", "medium", "large"],
+      "availablePersonalities": ["playful", "affectionate", "calm"],
+      "baseStats": {
+        "hungerDecayRate": 3,
+        "thirstDecayRate": 3,
+        "energyDecayRate": 2,
+        "happinessDecayRate": 3
+      }
+    },
+    {
+      "id": "corgi",
+      "categoryId": "dog",
+      "name": "Corgi",
+      "description": "Chó Corgi vui vẻ với đôi tai to đặc trưng",
+      "emoji": "🐕",
+      "availableSizes": ["small", "medium"],
+      "availablePersonalities": ["playful", "energetic", "affectionate"],
+      "baseStats": {
+        "hungerDecayRate": 4,
+        "thirstDecayRate": 4,
+        "energyDecayRate": 3,
+        "happinessDecayRate": 2
+      }
+    },
+    {
+      "id": "persian-cat",
+      "categoryId": "cat",
+      "name": "Mèo Ba Tư",
+      "description": "Mèo Ba Tư sang trọng với bộ lông dài mượt",
+      "emoji": "😺",
+      "availableSizes": ["small", "medium"],
+      "availablePersonalities": ["calm", "affectionate", "lazy"],
+      "baseStats": {
+        "hungerDecayRate": 2,
+        "thirstDecayRate": 2,
+        "energyDecayRate": 1,
+        "happinessDecayRate": 2
+      }
+    },
+    {
+      "id": "tabby-cat",
+      "categoryId": "cat",
+      "name": "Mèo Tabby",
+      "description": "Mèo Tabby kẻ sọc hoạt bát và tò mò",
+      "emoji": "🐈",
+      "availableSizes": ["small", "medium"],
+      "availablePersonalities": ["curious", "playful", "energetic"],
+      "baseStats": {
+        "hungerDecayRate": 2,
+        "thirstDecayRate": 3,
+        "energyDecayRate": 2,
+        "happinessDecayRate": 2
+      }
+    },
+    {
+      "id": "black-cat",
+      "categoryId": "cat",
+      "name": "Mèo Đen",
+      "description": "Mèo đen bí ẩn và độc lập",
+      "emoji": "🐈‍⬛",
+      "availableSizes": ["small", "medium"],
+      "availablePersonalities": ["calm", "lazy", "curious"],
+      "baseStats": {
+        "hungerDecayRate": 2,
+        "thirstDecayRate": 2,
+        "energyDecayRate": 1,
+        "happinessDecayRate": 1
+      }
+    },
+    {
+      "id": "golden-hamster",
+      "categoryId": "hamster",
+      "name": "Hamster Vàng",
+      "description": "Hamster vàng nhỏ xinh và hiếu động",
+      "emoji": "🐹",
+      "availableSizes": ["small"],
+      "availablePersonalities": ["curious", "energetic", "playful"],
+      "baseStats": {
+        "hungerDecayRate": 5,
+        "thirstDecayRate": 4,
+        "energyDecayRate": 3,
+        "happinessDecayRate": 3
+      }
+    },
+    {
+      "id": "dwarf-hamster",
+      "categoryId": "hamster",
+      "name": "Hamster Lùn",
+      "description": "Hamster lùn Roborovski siêu tốc",
+      "emoji": "🐭",
+      "availableSizes": ["small"],
+      "availablePersonalities": ["energetic", "curious", "playful"],
+      "baseStats": {
+        "hungerDecayRate": 5,
+        "thirstDecayRate": 5,
+        "energyDecayRate": 4,
+        "happinessDecayRate": 3
+      }
+    },
+    {
+      "id": "rabbit",
+      "categoryId": "other",
+      "name": "Thỏ",
+      "description": "Thỏ bông mềm mại và nhút nhát",
+      "emoji": "🐰",
+      "availableSizes": ["small", "medium"],
+      "availablePersonalities": ["calm", "affectionate", "curious"],
+      "baseStats": {
+        "hungerDecayRate": 3,
+        "thirstDecayRate": 3,
+        "energyDecayRate": 2,
+        "happinessDecayRate": 3
+      }
+    },
+    {
+      "id": "parrot",
+      "categoryId": "other",
+      "name": "Vẹt",
+      "description": "Vẹt biết nói thông minh và vui nhộn",
+      "emoji": "🦜",
+      "availableSizes": ["small"],
+      "availablePersonalities": ["playful", "curious", "energetic"],
+      "baseStats": {
+        "hungerDecayRate": 3,
+        "thirstDecayRate": 3,
+        "energyDecayRate": 2,
+        "happinessDecayRate": 4
+      }
+    }
+  ],
+  "personalities": [
+    { "id": "playful", "label": "Hiếu động", "emoji": "🎮", "description": "Thích chơi đùa, cần nhiều hoạt động" },
+    { "id": "lazy", "label": "Lười biếng", "emoji": "😴", "description": "Thích ngủ và nghỉ ngơi" },
+    { "id": "energetic", "label": "Năng nổ", "emoji": "⚡", "description": "Tràn đầy năng lượng, cần vận động nhiều" },
+    { "id": "calm", "label": "Điềm tĩnh", "emoji": "🌸", "description": "Yên lặng, dễ chăm sóc" },
+    { "id": "curious", "label": "Tò mò", "emoji": "🔍", "description": "Thích khám phá mọi thứ" },
+    { "id": "affectionate", "label": "Tình cảm", "emoji": "💕", "description": "Thích được yêu thương và âu yếm" }
+  ]
+}

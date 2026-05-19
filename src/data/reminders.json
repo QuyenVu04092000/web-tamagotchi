@@ -1,0 +1,44 @@
+{
+  "defaultReminders": [
+    {
+      "id": "reminder-breakfast",
+      "title": "Cho ăn sáng",
+      "type": "feed",
+      "time": "07:00",
+      "repeatPattern": "daily",
+      "isEnabled": true
+    },
+    {
+      "id": "reminder-lunch",
+      "title": "Cho ăn trưa",
+      "type": "feed",
+      "time": "12:00",
+      "repeatPattern": "daily",
+      "isEnabled": true
+    },
+    {
+      "id": "reminder-dinner",
+      "title": "Cho ăn tối",
+      "type": "feed",
+      "time": "18:00",
+      "repeatPattern": "daily",
+      "isEnabled": true
+    },
+    {
+      "id": "reminder-morning-water",
+      "title": "Thêm nước buổi sáng",
+      "type": "drink",
+      "time": "08:00",
+      "repeatPattern": "daily",
+      "isEnabled": false
+    },
+    {
+      "id": "reminder-bedtime",
+      "title": "Cho thú cưng ngủ",
+      "type": "sleep",
+      "time": "22:00",
+      "repeatPattern": "daily",
+      "isEnabled": false
+    }
+  ]
+}

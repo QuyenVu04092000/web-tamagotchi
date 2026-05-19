@@ -1,0 +1,134 @@
+{
+  "items": [
+    {
+      "id": "dry-food-basic",
+      "name": "Thức ăn khô cơ bản",
+      "description": "Hạt khô dinh dưỡng cho thú cưng",
+      "emoji": "🦴",
+      "category": "food",
+      "price": 10,
+      "statEffects": { "hunger": 30 },
+      "isConsumable": true
+    },
+    {
+      "id": "wet-food-premium",
+      "name": "Pate cao cấp",
+      "description": "Pate thơm ngon, thú cưng rất thích",
+      "emoji": "🥫",
+      "category": "food",
+      "price": 25,
+      "statEffects": { "hunger": 50, "happiness": 10 },
+      "isConsumable": true
+    },
+    {
+      "id": "treat-snack",
+      "name": "Bánh thưởng",
+      "description": "Bánh ngon dành cho lúc thưởng",
+      "emoji": "🍪",
+      "category": "food",
+      "price": 15,
+      "statEffects": { "hunger": 15, "happiness": 20 },
+      "isConsumable": true
+    },
+    {
+      "id": "water-bottle",
+      "name": "Nước sạch",
+      "description": "Nước uống trong lành cho thú cưng",
+      "emoji": "💧",
+      "category": "drink",
+      "price": 5,
+      "statEffects": { "thirst": 40 },
+      "isConsumable": true
+    },
+    {
+      "id": "energy-drink",
+      "name": "Nước tăng lực",
+      "description": "Tăng năng lượng nhanh chóng",
+      "emoji": "⚡",
+      "category": "drink",
+      "price": 20,
+      "statEffects": { "thirst": 30, "energy": 30 },
+      "isConsumable": true
+    },
+    {
+      "id": "shampoo-basic",
+      "name": "Dầu gội cơ bản",
+      "description": "Làm sạch bộ lông thú cưng",
+      "emoji": "🧴",
+      "category": "hygiene",
+      "price": 15,
+      "statEffects": { "hygiene": 40 },
+      "isConsumable": true
+    },
+    {
+      "id": "grooming-kit",
+      "name": "Bộ chải lông",
+      "description": "Chải lông và cắt tỉa gọn gàng",
+      "emoji": "✂️",
+      "category": "hygiene",
+      "price": 30,
+      "statEffects": { "hygiene": 60, "happiness": 10 },
+      "isConsumable": false
+    },
+    {
+      "id": "toy-ball",
+      "name": "Bóng cao su",
+      "description": "Bóng vui nhộn để chơi đùa",
+      "emoji": "⚽",
+      "category": "toy",
+      "price": 20,
+      "statEffects": { "happiness": 30, "energy": -15 },
+      "isConsumable": false
+    },
+    {
+      "id": "toy-feather",
+      "name": "Đồ chơi lông vũ",
+      "description": "Que lông vũ kích thích bản năng săn mồi",
+      "emoji": "🪶",
+      "category": "toy",
+      "price": 15,
+      "statEffects": { "happiness": 25, "energy": -10 },
+      "isConsumable": false
+    },
+    {
+      "id": "toy-wheel",
+      "name": "Bánh xe chạy",
+      "description": "Bánh xe cho hamster vận động",
+      "emoji": "⚙️",
+      "category": "toy",
+      "price": 35,
+      "statEffects": { "happiness": 20, "energy": -20 },
+      "isConsumable": false
+    },
+    {
+      "id": "furniture-cushion",
+      "name": "Đệm êm",
+      "description": "Đệm mềm ấm để nằm nghỉ",
+      "emoji": "🛏️",
+      "category": "furniture",
+      "price": 50,
+      "statEffects": { "energy": 10 },
+      "isConsumable": false
+    },
+    {
+      "id": "furniture-house",
+      "name": "Nhà nhỏ",
+      "description": "Ngôi nhà nhỏ xinh cho thú cưng",
+      "emoji": "🏡",
+      "category": "furniture",
+      "price": 80,
+      "statEffects": { "happiness": 5 },
+      "isConsumable": false
+    },
+    {
+      "id": "medicine-basic",
+      "name": "Thuốc cơ bản",
+      "description": "Thuốc khi thú cưng không khỏe",
+      "emoji": "💊",
+      "category": "medicine",
+      "price": 40,
+      "statEffects": { "hygiene": 20, "happiness": 10, "energy": 20 },
+      "isConsumable": true
+    }
+  ]
+}

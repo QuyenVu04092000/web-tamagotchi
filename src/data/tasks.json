@@ -1,0 +1,49 @@
+{
+  "sampleTasks": [
+    {
+      "id": "task-study-1",
+      "title": "Học bài 30 phút",
+      "description": "Ôn tập bài học trong 30 phút tập trung",
+      "category": "study",
+      "priority": "high",
+      "rewardCoins": 20,
+      "rewardExp": 30
+    },
+    {
+      "id": "task-exercise-1",
+      "title": "Tập thể dục buổi sáng",
+      "description": "Tập 15 phút yoga hoặc đi bộ nhanh",
+      "category": "exercise",
+      "priority": "medium",
+      "rewardCoins": 15,
+      "rewardExp": 25
+    },
+    {
+      "id": "task-chores-1",
+      "title": "Dọn dẹp phòng",
+      "description": "Lau dọn và sắp xếp đồ đạc gọn gàng",
+      "category": "chores",
+      "priority": "medium",
+      "rewardCoins": 10,
+      "rewardExp": 15
+    },
+    {
+      "id": "task-work-1",
+      "title": "Hoàn thành báo cáo",
+      "description": "Viết và nộp báo cáo công việc",
+      "category": "work",
+      "priority": "high",
+      "rewardCoins": 25,
+      "rewardExp": 40
+    },
+    {
+      "id": "task-creative-1",
+      "title": "Vẽ tranh sáng tạo",
+      "description": "Dành 20 phút vẽ hoặc làm đồ thủ công",
+      "category": "creative",
+      "priority": "low",
+      "rewardCoins": 10,
+      "rewardExp": 20
+    }
+  ]
+}
